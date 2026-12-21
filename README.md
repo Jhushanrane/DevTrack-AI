@@ -26,6 +26,20 @@ provides personalized skill recommendations.
 - Personalized skill recommendations
 - SQLite analysis history
 - Automated unit testing
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[User] --> B[Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[GitHub API]
+    D --> E[Repository Data]
+    E --> F[Skill Detection Engine]
+    F --> G[Recommendation Engine]
+    G --> H[SQLite Database]
+    G --> I[Dashboard]
+    I --> J[Charts and Analytics]
+```
 
 ## Tech Stack
 
