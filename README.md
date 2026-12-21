@@ -6,7 +6,8 @@ provides personalized skill recommendations.
 
 ## Dashboard Preview
 
-![DevTrack AI Dashboard](screenshots/dashboard.png)
+![DevTrack AI Dashboard](./screenshots/dashboard.png)
+
 ## Features
 
 - GitHub profile analysis
