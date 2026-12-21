@@ -60,6 +60,21 @@ DevTrack-AI/
 ├── screenshots/
 ├── requirements.txt
 └── README.md
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[User] --> B[Frontend Dashboard]
+    B --> C[FastAPI Backend]
+    C --> D[GitHub API]
+    D --> E[Repository Data]
+    E --> F[Analyzer]
+    F --> G[Skill Detector]
+    G --> H[Recommendation Engine]
+    H --> I[SQLite Database]
+    H --> J[Dashboard Results]
+    J --> B
+```
 
 ## Installation
 
