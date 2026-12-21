@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b1120;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+
+nav {
+    background: #111c30;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #334155;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a, nav span {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+/* Homepage */
+
+.hero {
+    max-width: 850px;
+    margin: 130px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+/* Search form */
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 15px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #1e293b;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+/* Dashboard */
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card, .panel {
+    background: #1e293b;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.stat-card p {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-top: 10px;
+}
+
+.panel {
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    margin-bottom: 18px;
+}
+
+/* GitHub profile */
+
+#profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+/* Skill badges */
+
+.skill {
+    display: inline-block;
+    background: #0c4a6e;
+    color: #e0f2fe;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+/* Graph */
+
+#languageChart {
+    max-height: 350px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 700px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .dashboard {
+        padding: 15px;
+    }
+}

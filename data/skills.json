@@ -1,0 +1,54 @@
+{
+    "Programming Languages": [
+        "C++",
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C#",
+        "Go",
+        "Rust",
+        "Kotlin"
+    ],
+    "Web Development": [
+        "HTML",
+        "CSS",
+        "React",
+        "Node.js",
+        "Django",
+        "Flask",
+        "FastAPI",
+        "Spring Boot"
+    ],
+    "Database": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "SQLite",
+        "Database Design"
+    ],
+    "Data Science and AI": [
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Pandas",
+        "NumPy",
+        "OpenCV",
+        "Artificial Intelligence"
+    ],
+    "Computer Science": [
+        "Data Structures",
+        "Algorithms",
+        "Object Oriented Programming",
+        "Operating Systems"
+    ],
+    "Embedded Systems": [
+        "Arduino",
+        "ESP32",
+        "Raspberry Pi",
+        "Embedded Systems",
+        "IoT"
+    ]
+}
