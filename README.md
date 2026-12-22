@@ -1,4 +1,5 @@
 # DevTrack AI
+![Automated Tests](https://github.com/Jhushanrane/DevTrack-AI/actions/workflows/tests.yml/badge.svg)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
